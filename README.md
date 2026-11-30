@@ -115,3 +115,17 @@ if (hienTai != null) {
         txtConLai.text = "Chỗ còn lại: $conLai"
     }
 }
+package com.ute.viechoc_2415053122203
+
+import java.io.Serializable
+
+data class CongViec(
+    val id: Int,
+    val tieuDe: String,
+    val nhom: String,
+    val soPhut: Int,
+    val daHoanThanh: Boolean = false,
+    // 2 thuộc tính tự chọn theo yêu cầu đề
+    val mucDoUuTien: String = "Trung bình",
+    val ghiChu: String = ""
+) : Serializable
